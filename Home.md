@@ -5,8 +5,9 @@ Willkommen beim GitHub Wiki Training!
 ## Ziele
 
 ## Themen
-1. [README-File](README---File)
-2. [LICENSE-File](LICENSE---File)
-2. [GitHub Wiki](GitHub---Wiki)
-3. [GitHub Issues und Project Boards](GitHub-Issues-und-Project-Boards)
-4. [GitHub Pages](GitHub---Pages)
+1. [README-File](01-README---File)
+2. [LICENSE-File](02-LICENSE---File)
+3. [Markdown-Basics](03-Markdown---Basics)
+4. [GitHub Wiki](04-GitHub---Wiki)
+5. [GitHub Issues und Project Boards](05-GitHub-Issues-und-Project-Boards)
+6. [GitHub Pages](06-GitHub---Pages)
