@@ -4,7 +4,7 @@ Bearbeiten eines README zu üben, soll dieses erweitert werden.
 ## Vorbereitende Schritte
 Forke das Repository des Workshops:
 
-<img src="https://github.com/Gepardec/github-wiki-training/wiki/01_ReadMe/01_example/forking.gif" with=800/>
+<img src="https://raw.githubusercontent.com/wiki/Gepardec/github-wiki-training/01_ReadMe/02_example/forking.gif" width=800/>
 
 ## Aufgabe
 Ergänze das README um eine *Installationsanleitung*. Beschreibe dabei wie die HelloWorldApp gebaut werden kann (über
