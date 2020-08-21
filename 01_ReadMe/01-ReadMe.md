@@ -1,7 +1,7 @@
 ## Wozu braucht man ein README?
 > You can add a README file to your repository to tell other people why your project is useful, what they can do with your project, and how they can use it.
 > 
-> from: <cite>[About READMEs](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/about-readmes)
+> from: [About READMEs](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/about-readmes)
 
 Das README ist oft die erste Form der Dokumentation eines Projekts. Es ist das erste, dass ein Besucher eines
 Projekts sieht und ist daher auch entscheidend, ob sich dieser weiter mit dem Projekt befasst oder nicht.<br/>
