@@ -32,7 +32,7 @@ ausgelagert (LICENSE.md)
 Um diese Kriterien einfach zu erfüllen gibt es auch Vorlagen für READMEs:
 * https://gist.github.com/fvcproductions/1bfc2d4aecb01a834b46
 * https://gist.github.com/xavi-belloso/9a4be65ae59261cbfe013d8dad3a731b
-*https://gist.github.com/Sebastp/810292edd0b27f9c5feb98a2f7793820
+* https://gist.github.com/Sebastp/810292edd0b27f9c5feb98a2f7793820
 
 ### Quellen:
 * https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/about-readmes
